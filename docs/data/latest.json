@@ -15,12 +15,12 @@
   },
   "timeline": {
     "now": 65.94,
-    "prev_close": 60.96,
-    "week_ago": 61.42,
+    "prev_close": 65.07,
+    "week_ago": 61.35,
     "month_ago": 32.87,
     "year_ago": 52.26
   },
-  "updated_at": "2026-11-28T20:24:44+00:00",
+  "updated_at": "2026-11-29T20:45:35+00:00",
   "history_days": 361,
   "core_history_days": 361
 }
