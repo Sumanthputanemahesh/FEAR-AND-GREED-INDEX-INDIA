@@ -1,17 +1,17 @@
 [
   {
-    "time": "13:25",
-    "timestamp": "2026-11-27T13:25:53+00:00",
-    "composite": 67.79,
+    "time": "14:50",
+    "timestamp": "2026-11-30T14:50:27+00:00",
+    "composite": 66.8,
     "zone": "Greed",
-    "nifty_close": 25607.19921875,
+    "nifty_close": 26150.55078125,
     "components": {
-      "strength": 55.0,
-      "breadth": 90.0,
-      "put_call": 38.2,
-      "momentum": 98.8,
-      "volatility": 26.3,
-      "safe_haven": 98.4
+      "strength": 30.3,
+      "breadth": 49.4,
+      "put_call": 92.4,
+      "momentum": 100.0,
+      "volatility": 28.7,
+      "safe_haven": 100.0
     },
     "live_components": [
       "momentum",
@@ -19,8 +19,8 @@
       "volatility"
     ],
     "frozen_as_of": {
-      "core": "2026-11-25",
-      "extended": "2026-11-25"
+      "core": "2026-11-27",
+      "extended": "2026-11-27"
     }
   }
 ]
