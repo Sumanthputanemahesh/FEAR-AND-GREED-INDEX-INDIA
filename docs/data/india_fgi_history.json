@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:45:35",
+  "generated_at": "2026-12-01T02:47:42",
   "core": [
     {
       "date": "2025-06-11",
@@ -4692,6 +4692,19 @@
         "breadth": 49.4,
         "safe_haven": 98.41,
         "put_call": 92.43
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "composite_score": 61.09,
+      "zone": "Greed",
+      "components": {
+        "momentum": 100.0,
+        "volatility": 28.69,
+        "strength": 55.38,
+        "breadth": 67.33,
+        "safe_haven": 100.0,
+        "put_call": 15.14
       }
     }
   ],
@@ -9387,6 +9400,19 @@
         "breadth": 49.4,
         "safe_haven": 98.41,
         "put_call": 92.43
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "composite_score": 61.09,
+      "zone": "Greed",
+      "components": {
+        "momentum": 100.0,
+        "volatility": 28.69,
+        "strength": 55.38,
+        "breadth": 67.33,
+        "safe_haven": 100.0,
+        "put_call": 15.14
       }
     }
   ]
