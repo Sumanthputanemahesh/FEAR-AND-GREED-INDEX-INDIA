@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:01:52",
+  "generated_at": "2026-12-03T15:10:43",
   "core": [
     {
       "date": "2025-06-11",
@@ -4718,6 +4718,32 @@
         "breadth": 58.17,
         "safe_haven": 98.01,
         "put_call": 70.12
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "composite_score": 62.95,
+      "zone": "Greed",
+      "components": {
+        "momentum": 98.01,
+        "volatility": 29.88,
+        "strength": 55.38,
+        "breadth": 25.1,
+        "safe_haven": 94.02,
+        "put_call": 75.3
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "composite_score": 62.22,
+      "zone": "Greed",
+      "components": {
+        "momentum": 96.81,
+        "volatility": 36.65,
+        "strength": 55.38,
+        "breadth": 25.1,
+        "safe_haven": 92.43,
+        "put_call": 66.93
       }
     }
   ],
@@ -9439,6 +9465,32 @@
         "breadth": 58.17,
         "safe_haven": 98.01,
         "put_call": 70.12
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "composite_score": 62.95,
+      "zone": "Greed",
+      "components": {
+        "momentum": 98.01,
+        "volatility": 29.88,
+        "strength": 55.38,
+        "breadth": 25.1,
+        "safe_haven": 94.02,
+        "put_call": 75.3
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "composite_score": 62.22,
+      "zone": "Greed",
+      "components": {
+        "momentum": 96.81,
+        "volatility": 36.65,
+        "strength": 55.38,
+        "breadth": 25.1,
+        "safe_haven": 92.43,
+        "put_call": 66.93
       }
     }
   ]
