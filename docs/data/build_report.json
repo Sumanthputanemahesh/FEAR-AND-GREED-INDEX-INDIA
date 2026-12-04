@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:10:11.407626",
+  "generated_at": "2026-12-04T21:03:10.872765",
   "steps": {
     "momentum": {
       "status": "OK",
@@ -17,17 +17,17 @@
         "2008-03-03",
         "2026-12-03"
       ],
-      "latest": 15.3125
+      "latest": 15.3100004196167
     },
     "strength_and_breadth": {
       "status": "OK",
       "n_constituents_used": 48,
       "n_requested": 48,
       "missing": [],
-      "breadth_rows": 7757,
-      "strength_rows": 7702,
-      "breadth_latest": -5.224726791110806,
-      "strength_latest": 1.0
+      "breadth_rows": 7758,
+      "strength_rows": 7703,
+      "breadth_latest": -4.274776465454295,
+      "strength_latest": 0.5
     },
     "safe_haven": {
       "status": "OK",
@@ -40,7 +40,7 @@
       "latest": 0.06902762112298566,
       "probe": {
         "LTGILTBEES.NS": {
-          "rows": 1854,
+          "rows": 1855,
           "from": "2018-05-11",
           "USED": true
         },
@@ -58,14 +58,14 @@
     },
     "put_call": {
       "status": "OK",
-      "rows": 617,
-      "newly_fetched": 2,
+      "rows": 618,
+      "newly_fetched": 1,
       "days_unavailable": 31,
       "range": [
         "2024-06-05",
-        "2026-12-03"
+        "2026-12-04"
       ],
-      "latest_pcr": 0.8936,
+      "latest_pcr": 0.9873,
       "note": "PCR is INVERTED when normalised (high PCR = fear)."
     },
     "credit_spread": {
