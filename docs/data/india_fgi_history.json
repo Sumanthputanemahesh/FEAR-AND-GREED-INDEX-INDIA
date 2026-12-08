@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:24:23",
+  "generated_at": "2026-12-08T23:40:19",
   "core": [
     {
       "date": "2025-06-11",
@@ -4761,13 +4761,13 @@
     },
     {
       "date": "2026-12-07",
-      "composite_score": 60.03,
+      "composite_score": 60.89,
       "zone": "Greed",
       "components": {
         "momentum": 98.01,
         "volatility": 39.84,
         "strength": 55.38,
-        "breadth": 61.35,
+        "breadth": 66.53,
         "safe_haven": 90.84,
         "put_call": 14.74
       }
@@ -9534,13 +9534,13 @@
     },
     {
       "date": "2026-12-07",
-      "composite_score": 60.03,
+      "composite_score": 60.89,
       "zone": "Greed",
       "components": {
         "momentum": 98.01,
         "volatility": 39.84,
         "strength": 55.38,
-        "breadth": 61.35,
+        "breadth": 66.53,
         "safe_haven": 90.84,
         "put_call": 14.74
       }

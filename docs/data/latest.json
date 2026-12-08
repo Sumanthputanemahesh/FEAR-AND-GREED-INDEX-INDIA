@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "fgi": 60.03,
+  "fgi": 60.89,
   "zone": "Greed",
   "source": "extended",
   "n_components": 6,
@@ -9,18 +9,18 @@
     "momentum": 98.0,
     "volatility": 39.8,
     "strength": 55.4,
-    "breadth": 61.4,
+    "breadth": 66.5,
     "safe_haven": 90.8,
     "put_call": 14.7
   },
   "timeline": {
-    "now": 60.03,
+    "now": 60.89,
     "prev_close": 59.3,
     "week_ago": 62.35,
     "month_ago": 62.35,
     "year_ago": 64.41
   },
-  "updated_at": "2026-12-08T02:24:23+00:00",
+  "updated_at": "2026-12-08T23:40:19+00:00",
   "history_days": 367,
   "core_history_days": 367
 }
