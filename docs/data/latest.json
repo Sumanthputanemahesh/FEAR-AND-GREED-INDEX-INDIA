@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-07",
-  "fgi": 60.89,
+  "date": "2026-12-09",
+  "fgi": 64.28,
   "zone": "Greed",
   "source": "extended",
   "n_components": 6,
-  "nifty_close": 25921.19921875,
+  "nifty_close": 25963.349609375,
   "components": {
-    "momentum": 98.0,
-    "volatility": 39.8,
+    "momentum": 97.6,
+    "volatility": 43.0,
     "strength": 55.4,
-    "breadth": 66.5,
-    "safe_haven": 90.8,
-    "put_call": 14.7
+    "breadth": 62.2,
+    "safe_haven": 84.9,
+    "put_call": 42.6
   },
   "timeline": {
-    "now": 60.89,
-    "prev_close": 59.3,
-    "week_ago": 62.35,
-    "month_ago": 62.35,
-    "year_ago": 64.41
+    "now": 64.28,
+    "prev_close": 67.53,
+    "week_ago": 62.95,
+    "month_ago": 65.21,
+    "year_ago": 52.32
   },
-  "updated_at": "2026-12-08T23:40:19+00:00",
-  "history_days": 367,
-  "core_history_days": 367
+  "updated_at": "2026-12-10T03:25:26+00:00",
+  "history_days": 369,
+  "core_history_days": 369
 }
