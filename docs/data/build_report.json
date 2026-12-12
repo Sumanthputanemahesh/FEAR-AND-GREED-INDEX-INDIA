@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:00:07.231522",
+  "generated_at": "2026-12-12T05:59:13.488318",
   "steps": {
     "momentum": {
       "status": "OK",
@@ -8,7 +8,7 @@
         "2008-03-14",
         "2026-12-11"
       ],
-      "latest": 1597.3432812499996
+      "latest": 1848.1720312500001
     },
     "volatility": {
       "status": "OK",
@@ -17,7 +17,7 @@
         "2008-03-03",
         "2026-12-11"
       ],
-      "latest": 14.904999732971191
+      "latest": 14.850000381469727
     },
     "strength_and_breadth": {
       "status": "OK",
@@ -26,7 +26,7 @@
       "missing": [],
       "breadth_rows": 7763,
       "strength_rows": 7708,
-      "breadth_latest": -4.272447875401817,
+      "breadth_latest": -3.3137701894514033,
       "strength_latest": 0.5
     },
     "safe_haven": {
@@ -37,7 +37,7 @@
         "2018-10-05",
         "2026-12-11"
       ],
-      "latest": 0.00617961265985989,
+      "latest": 0.01549104379919064,
       "probe": {
         "LTGILTBEES.NS": {
           "rows": 1860,
@@ -58,14 +58,14 @@
     },
     "put_call": {
       "status": "OK",
-      "rows": 622,
+      "rows": 623,
       "newly_fetched": 1,
-      "days_unavailable": 32,
+      "days_unavailable": 31,
       "range": [
         "2024-06-05",
-        "2026-12-10"
+        "2026-12-11"
       ],
-      "latest_pcr": 0.7744,
+      "latest_pcr": 1.1765,
       "note": "PCR is INVERTED when normalised (high PCR = fear)."
     },
     "credit_spread": {
@@ -87,13 +87,13 @@
           "safe_haven",
           "put_call"
         ],
-        "n_days": 370,
+        "n_days": 371,
         "range": [
           "2025-06-11",
-          "2026-12-10"
+          "2026-12-11"
         ],
-        "latest": 61.89,
-        "zone": "Greed"
+        "latest": 49.07,
+        "zone": "Neutral"
       },
       "extended": {
         "components": [
@@ -104,13 +104,13 @@
           "safe_haven",
           "put_call"
         ],
-        "n_days": 370,
+        "n_days": 371,
         "range": [
           "2025-06-11",
-          "2026-12-10"
+          "2026-12-11"
         ],
-        "latest": 61.89,
-        "zone": "Greed"
+        "latest": 49.07,
+        "zone": "Neutral"
       }
     },
     "FINAL": {
@@ -126,24 +126,24 @@
       "n_components": 6,
       "date_range": [
         "2025-06-11",
-        "2026-12-10"
+        "2026-12-11"
       ],
-      "n_days": 370,
-      "latest_date": "2026-12-10",
-      "latest_score": 61.89,
-      "latest_zone": "Greed",
+      "n_days": 371,
+      "latest_date": "2026-12-11",
+      "latest_score": 49.07,
+      "latest_zone": "Neutral",
       "latest_components": {
-        "momentum": 94.82,
-        "volatility": 42.23,
+        "momentum": 96.81,
+        "volatility": 40.24,
         "strength": 30.28,
-        "breadth": 39.04,
+        "breadth": 33.07,
         "safe_haven": 77.69,
-        "put_call": 87.25
+        "put_call": 16.33
       },
       "zone_distribution_pct": {
-        "Greed": 34.6,
+        "Greed": 34.5,
         "Fear": 27.0,
-        "Neutral": 24.1,
+        "Neutral": 24.3,
         "Extreme Fear": 13.2,
         "Extreme Greed": 1.1
       }
