@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-13T04:44:39.540334",
+  "generated_at": "2026-12-14T03:53:32.329999",
   "steps": {
     "momentum": {
       "status": "OK",
-      "rows": 4595,
+      "rows": 4596,
       "range": [
         "2008-03-14",
-        "2026-12-11"
+        "2026-12-14"
       ],
-      "latest": 1848.1720312500001
+      "latest": 1864.0048281249983
     },
     "volatility": {
       "status": "OK",
-      "rows": 4600,
+      "rows": 4601,
       "range": [
         "2008-03-03",
-        "2026-12-11"
+        "2026-12-14"
       ],
-      "latest": 14.850000381469727
+      "latest": 15.125
     },
     "strength_and_breadth": {
       "status": "OK",
       "n_constituents_used": 48,
       "n_requested": 48,
       "missing": [],
-      "breadth_rows": 7763,
-      "strength_rows": 7708,
-      "breadth_latest": -1.1319520076332201,
+      "breadth_rows": 7764,
+      "strength_rows": 7709,
+      "breadth_latest": 1.073857448300094,
       "strength_latest": 1.0
     },
     "safe_haven": {
       "status": "OK",
       "bond_ticker_used": "LTGILTBEES.NS",
-      "rows": 1838,
+      "rows": 1839,
       "range": [
         "2018-10-05",
-        "2026-12-11"
+        "2026-12-14"
       ],
-      "latest": 0.01549104379919064,
+      "latest": 0.020293669361452826,
       "probe": {
         "LTGILTBEES.NS": {
-          "rows": 1860,
+          "rows": 1861,
           "from": "2018-05-11",
           "USED": true
         },
         "GILT5YBEES.NS": {
-          "rows": 1397,
+          "rows": 1398,
           "from": "2021-04-07",
           "USED": false
         },
         "EBBETF0433.NS": {
-          "rows": 436,
+          "rows": 437,
           "from": "2025-03-03",
           "USED": false
         }
@@ -60,7 +60,7 @@
       "status": "OK",
       "rows": 623,
       "newly_fetched": 0,
-      "days_unavailable": 31,
+      "days_unavailable": 32,
       "range": [
         "2024-06-05",
         "2026-12-11"
