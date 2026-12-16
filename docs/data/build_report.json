@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-15T10:11:56.132273",
+  "generated_at": "2026-12-16T06:01:27.994563",
   "steps": {
     "momentum": {
       "status": "OK",
       "rows": 4597,
       "range": [
         "2008-03-14",
-        "2026-12-15"
+        "2026-12-16"
       ],
-      "latest": 1792.128468750001
+      "latest": 1673.7840312500011
     },
     "volatility": {
       "status": "OK",
       "rows": 4602,
       "range": [
         "2008-03-03",
-        "2026-12-15"
+        "2026-12-16"
       ],
-      "latest": 14.234999656677246
+      "latest": 14.557499885559082
     },
     "strength_and_breadth": {
       "status": "OK",
       "n_constituents_used": 48,
       "n_requested": 48,
       "missing": [],
-      "breadth_rows": 7765,
-      "strength_rows": 7710,
-      "breadth_latest": -1.9643645670933132,
+      "breadth_rows": 7766,
+      "strength_rows": 7711,
+      "breadth_latest": -3.7229098524151913,
       "strength_latest": 1.0
     },
     "safe_haven": {
@@ -35,12 +35,12 @@
       "rows": 1840,
       "range": [
         "2018-10-05",
-        "2026-12-15"
+        "2026-12-16"
       ],
-      "latest": 0.009528045132640939,
+      "latest": 0.009559349069610201,
       "probe": {
         "LTGILTBEES.NS": {
-          "rows": 1862,
+          "rows": 1863,
           "from": "2018-05-11",
           "USED": true
         },
@@ -58,14 +58,14 @@
     },
     "put_call": {
       "status": "OK",
-      "rows": 624,
+      "rows": 625,
       "newly_fetched": 1,
       "days_unavailable": 32,
       "range": [
         "2024-06-05",
-        "2026-12-14"
+        "2026-12-15"
       ],
-      "latest_pcr": 0.8396,
+      "latest_pcr": 0.8875,
       "note": "PCR is INVERTED when normalised (high PCR = fear)."
     },
     "credit_spread": {
