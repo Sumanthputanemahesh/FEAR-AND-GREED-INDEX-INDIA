@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-16T21:17:07.495366",
+  "generated_at": "2026-12-17T17:58:48.373206",
   "steps": {
     "momentum": {
       "status": "OK",
-      "rows": 4597,
+      "rows": 4599,
       "range": [
         "2008-03-14",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "latest": 1792.128468750001
+      "latest": 1525.7620625000018
     },
     "volatility": {
       "status": "OK",
-      "rows": 4602,
+      "rows": 4604,
       "range": [
         "2008-03-03",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "latest": 14.25
+      "latest": 14.162500381469727
     },
     "strength_and_breadth": {
       "status": "OK",
       "n_constituents_used": 48,
       "n_requested": 48,
       "missing": [],
-      "breadth_rows": 7766,
-      "strength_rows": 7711,
-      "breadth_latest": -1.607207373076347,
+      "breadth_rows": 7767,
+      "strength_rows": 7712,
+      "breadth_latest": -6.951351487062468,
       "strength_latest": 0.5
     },
     "safe_haven": {
       "status": "OK",
       "bond_ticker_used": "LTGILTBEES.NS",
-      "rows": 1840,
+      "rows": 1842,
       "range": [
         "2018-10-05",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "latest": 0.009528045132640939,
+      "latest": 0.007007522023231072,
       "probe": {
         "LTGILTBEES.NS": {
-          "rows": 1863,
+          "rows": 1864,
           "from": "2018-05-11",
           "USED": true
         },
         "GILT5YBEES.NS": {
-          "rows": 1399,
+          "rows": 1401,
           "from": "2021-04-07",
           "USED": false
         },
         "EBBETF0433.NS": {
-          "rows": 438,
+          "rows": 440,
           "from": "2025-03-03",
           "USED": false
         }
@@ -58,14 +58,14 @@
     },
     "put_call": {
       "status": "OK",
-      "rows": 625,
-      "newly_fetched": 0,
-      "days_unavailable": 32,
+      "rows": 627,
+      "newly_fetched": 2,
+      "days_unavailable": 31,
       "range": [
         "2024-06-05",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "latest_pcr": 0.8875,
+      "latest_pcr": 0.8263,
       "note": "PCR is INVERTED when normalised (high PCR = fear)."
     },
     "credit_spread": {
@@ -87,12 +87,12 @@
           "safe_haven",
           "put_call"
         ],
-        "n_days": 373,
+        "n_days": 375,
         "range": [
           "2025-06-11",
-          "2026-12-15"
+          "2026-12-17"
         ],
-        "latest": 63.41,
+        "latest": 55.31,
         "zone": "Greed"
       },
       "extended": {
@@ -104,12 +104,12 @@
           "safe_haven",
           "put_call"
         ],
-        "n_days": 373,
+        "n_days": 375,
         "range": [
           "2025-06-11",
-          "2026-12-15"
+          "2026-12-17"
         ],
-        "latest": 63.41,
+        "latest": 55.31,
         "zone": "Greed"
       }
     },
@@ -126,24 +126,24 @@
       "n_components": 6,
       "date_range": [
         "2025-06-11",
-        "2026-12-15"
+        "2026-12-17"
       ],
-      "n_days": 373,
-      "latest_date": "2026-12-15",
-      "latest_score": 63.41,
+      "n_days": 375,
+      "latest_date": "2026-12-17",
+      "latest_score": 55.31,
       "latest_zone": "Greed",
       "latest_components": {
-        "momentum": 96.02,
-        "volatility": 46.22,
-        "strength": 55.38,
-        "breadth": 44.62,
-        "safe_haven": 69.32,
-        "put_call": 68.92
+        "momentum": 91.24,
+        "volatility": 47.81,
+        "strength": 30.28,
+        "breadth": 16.73,
+        "safe_haven": 66.53,
+        "put_call": 79.28
       },
       "zone_distribution_pct": {
-        "Greed": 35.1,
-        "Fear": 26.8,
-        "Neutral": 23.9,
+        "Greed": 35.5,
+        "Fear": 26.7,
+        "Neutral": 23.7,
         "Extreme Fear": 13.1,
         "Extreme Greed": 1.1
       }
