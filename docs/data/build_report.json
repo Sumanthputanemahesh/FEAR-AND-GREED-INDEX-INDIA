@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:46:37.328890",
+  "generated_at": "2026-12-19T17:13:19.371278",
   "steps": {
     "momentum": {
       "status": "OK",
@@ -17,7 +17,7 @@
         "2008-03-03",
         "2026-12-18"
       ],
-      "latest": 13.392499923706055
+      "latest": 13.390000343322754
     },
     "strength_and_breadth": {
       "status": "OK",
@@ -45,12 +45,12 @@
           "USED": true
         },
         "GILT5YBEES.NS": {
-          "rows": 1402,
+          "rows": 1401,
           "from": "2021-04-07",
           "USED": false
         },
         "EBBETF0433.NS": {
-          "rows": 441,
+          "rows": 440,
           "from": "2025-03-03",
           "USED": false
         }
@@ -59,7 +59,7 @@
     "put_call": {
       "status": "OK",
       "rows": 628,
-      "newly_fetched": 1,
+      "newly_fetched": 0,
       "days_unavailable": 31,
       "range": [
         "2024-06-05",
@@ -92,7 +92,7 @@
           "2025-06-11",
           "2026-12-18"
         ],
-        "latest": 56.97,
+        "latest": 57.04,
         "zone": "Greed"
       },
       "extended": {
@@ -109,7 +109,7 @@
           "2025-06-11",
           "2026-12-18"
         ],
-        "latest": 56.97,
+        "latest": 57.04,
         "zone": "Greed"
       }
     },
@@ -130,11 +130,11 @@
       ],
       "n_days": 376,
       "latest_date": "2026-12-18",
-      "latest_score": 56.97,
+      "latest_score": 57.04,
       "latest_zone": "Greed",
       "latest_components": {
         "momentum": 92.83,
-        "volatility": 57.37,
+        "volatility": 57.77,
         "strength": 54.58,
         "breadth": 38.65,
         "safe_haven": 52.59,
