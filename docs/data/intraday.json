@@ -1,17 +1,17 @@
 [
   {
-    "time": "11:07",
-    "timestamp": "2026-12-23T11:07:23+00:00",
-    "composite": 60.54,
-    "zone": "Greed",
-    "nifty_close": 25526.0,
+    "time": "11:08",
+    "timestamp": "2026-12-24T11:08:29+00:00",
+    "composite": 53.72,
+    "zone": "Neutral",
+    "nifty_close": 25280.400390625,
     "components": {
       "strength": 30.3,
       "breadth": 16.7,
       "put_call": 96.0,
-      "momentum": 88.8,
-      "volatility": 63.7,
-      "safe_haven": 67.7
+      "momentum": 87.3,
+      "volatility": 69.3,
+      "safe_haven": 22.7
     },
     "live_components": [
       "momentum",
