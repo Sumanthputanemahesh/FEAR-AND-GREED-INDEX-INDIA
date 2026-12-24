@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-21",
-  "fgi": 53.45,
+  "date": "2026-12-23",
+  "fgi": 51.26,
   "zone": "Neutral",
   "source": "extended",
   "n_components": 6,
-  "nifty_close": 25562.55078125,
+  "nifty_close": 25526.0,
   "components": {
-    "momentum": 89.6,
-    "volatility": 53.4,
+    "momentum": 88.4,
+    "volatility": 64.1,
     "strength": 30.3,
-    "breadth": 16.7,
-    "safe_haven": 34.7,
-    "put_call": 96.0
+    "breadth": 17.9,
+    "safe_haven": 39.8,
+    "put_call": 66.9
   },
   "timeline": {
-    "now": 53.45,
-    "prev_close": 57.04,
-    "week_ago": 66.14,
-    "month_ago": 61.35,
-    "year_ago": 51.13
+    "now": 51.26,
+    "prev_close": 60.62,
+    "week_ago": 58.63,
+    "month_ago": 68.86,
+    "year_ago": 67.33
   },
-  "updated_at": "2026-12-23T19:12:08+00:00",
-  "history_days": 377,
-  "core_history_days": 377
+  "updated_at": "2026-12-24T19:02:00+00:00",
+  "history_days": 379,
+  "core_history_days": 379
 }
